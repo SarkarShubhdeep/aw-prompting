@@ -1,0 +1,2375 @@
+{
+  "ok": true,
+  "schemaVersion": 1,
+  "generatedAt": "2026-05-10T23:36:31.056Z",
+  "range": {
+    "preset": "3h",
+    "start": "2026-05-10T20:36:31.056Z",
+    "end": "2026-05-10T23:36:31.056Z"
+  },
+  "bucketId": "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local",
+  "bucketIds": [
+    "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local",
+    "aw-watcher-window_Shubhdeeps-MacBook-Pro.local",
+    "aw-watcher-window_Mac",
+    "aw-watcher-afk_Mac",
+    "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local",
+    "aw-watcher-web-chrome"
+  ],
+  "filters": {
+    "enabledWatchers": [
+      "window",
+      "web",
+      "afk"
+    ],
+    "ignoredApps": [
+      "Brave Browser"
+    ],
+    "ignoredSubstrings": []
+  },
+  "eventCount": 266,
+  "events": [
+    {
+      "app": "Google Chrome",
+      "title": "aw-gateway - Google Chrome",
+      "timestamp": "2026-05-10T23:36:26.538000+00:00",
+      "durationSeconds": 3.313,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "npm run dev",
+      "timestamp": "2026-05-10T23:36:26.015000+00:00",
+      "durationSeconds": 0.522,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "npm run dev",
+      "timestamp": "2026-05-10T23:36:26.015000+00:00",
+      "durationSeconds": 0,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "iTerm2",
+      "timestamp": "2026-05-10T23:36:23.596000+00:00",
+      "durationSeconds": 2.49,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:36:15.439000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "npm run dev",
+      "timestamp": "2026-05-10T23:36:11.858000+00:00",
+      "durationSeconds": 11.737,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "shubhdeepsarkar@Shubhdeeps-MacBook-Pro:~/Developer/my_project/MIE Team Jerry/activitywork/aw-gateway",
+      "timestamp": "2026-05-10T23:36:08.316000+00:00",
+      "durationSeconds": 3.541,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:36:06.803000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "shubhdeepsarkar@Shubhdeeps-MacBook-Pro:~",
+      "timestamp": "2026-05-10T23:35:59.851000+00:00",
+      "durationSeconds": 8.464,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "shubhdeepsarkar@Shubhdeeps-MacBook-Pro:~ 🔔",
+      "timestamp": "2026-05-10T23:35:56.881000+00:00",
+      "durationSeconds": 2.969,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "shubhdeepsarkar@Shubhdeeps-MacBook-Pro:~",
+      "timestamp": "2026-05-10T23:35:49.850000+00:00",
+      "durationSeconds": 7.03,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "xcode-select",
+      "timestamp": "2026-05-10T23:35:46.348000+00:00",
+      "durationSeconds": 3.501,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "iTerm2",
+      "timestamp": "2026-05-10T23:35:45.845000+00:00",
+      "durationSeconds": 0.502,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "ollama run gemma3:4b --verbose",
+      "timestamp": "2026-05-10T23:35:17.358000+00:00",
+      "durationSeconds": 28.486,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:35:15.367000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "node",
+      "timestamp": "2026-05-10T23:35:11.750000+00:00",
+      "durationSeconds": 5.607,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "printf",
+      "timestamp": "2026-05-10T23:35:11.205000+00:00",
+      "durationSeconds": 0.544,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "git",
+      "timestamp": "2026-05-10T23:35:11.174000+00:00",
+      "durationSeconds": 0,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "iTerm2",
+      "title": "iTerm2",
+      "timestamp": "2026-05-10T23:35:10.588000+00:00",
+      "durationSeconds": 0.616,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Finder",
+      "title": "aw-prompting ",
+      "timestamp": "2026-05-10T23:35:02.098000+00:00",
+      "durationSeconds": 8.489,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "activitywatch-prompting.mdc — aw-prompting",
+      "timestamp": "2026-05-10T23:34:44.174000+00:00",
+      "durationSeconds": 17.923,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:34:05.819000+00:00",
+      "durationSeconds": 60.081,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:34:02.981000+00:00",
+      "durationSeconds": 41.192,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama",
+      "title": "Ollama",
+      "timestamp": "2026-05-10T23:34:01.156000+00:00",
+      "durationSeconds": 1.824,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:33:45.376000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:33:05.758000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:32:45.322000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "activitywatch-prompting.mdc — aw-prompting",
+      "timestamp": "2026-05-10T23:32:18.502000+00:00",
+      "durationSeconds": 102.653,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama",
+      "title": "Ollama",
+      "timestamp": "2026-05-10T23:32:13.460000+00:00",
+      "durationSeconds": 5.041,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:32:08.562000+00:00",
+      "durationSeconds": 4.897,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama",
+      "title": "Ollama",
+      "timestamp": "2026-05-10T23:32:07.668000+00:00",
+      "durationSeconds": 0.893,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:32:05.674000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:32:04.430000+00:00",
+      "durationSeconds": 3.237,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama",
+      "title": "Ollama",
+      "timestamp": "2026-05-10T23:32:03.574000+00:00",
+      "durationSeconds": 0.855,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:32:01.475000+00:00",
+      "durationSeconds": 2.098,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama",
+      "title": "Ollama",
+      "timestamp": "2026-05-10T23:32:00.494000+00:00",
+      "durationSeconds": 0.98,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:31:56.894000+00:00",
+      "durationSeconds": 3.599,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama",
+      "title": "Ollama",
+      "timestamp": "2026-05-10T23:31:44.618000+00:00",
+      "durationSeconds": 12.275,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:31:15.168000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:30:34.825000+00:00",
+      "durationSeconds": 30.773,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:30:34.812000+00:00",
+      "durationSeconds": 69.805,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "New Tab - Google Chrome",
+      "timestamp": "2026-05-10T23:30:24.782000+00:00",
+      "durationSeconds": 10.029,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:30:15.113000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:29:05.500000+00:00",
+      "durationSeconds": 60.05,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Unknown",
+      "title": "",
+      "timestamp": "2026-05-10T23:28:52.268000+00:00",
+      "durationSeconds": 450.402,
+      "watcher": "afk",
+      "bucketId": "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:28:48.766000+00:00",
+      "durationSeconds": 96.015,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "loginwindow",
+      "title": "Login",
+      "timestamp": "2026-05-10T23:28:46.421000+00:00",
+      "durationSeconds": 2.344,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:28:45.092000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:28:05.447000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:27:45.039000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:27:05.391000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Gemini",
+      "title": "Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:27:05.390000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:26:16.206000+00:00",
+      "durationSeconds": 150.214,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:26:15.052000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Gemini",
+      "title": "Google Gemini",
+      "url": "https://gemini.google.com/u/1/app/d7f21e50a662c0f8?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:26:05.340000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Gemini",
+      "title": "Google Gemini",
+      "url": "https://gemini.google.com/u/1/app?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:26:05.339000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Unknown",
+      "title": "",
+      "timestamp": "2026-05-10T23:25:45.982000+00:00",
+      "durationSeconds": 186.285,
+      "watcher": "afk",
+      "bucketId": "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:25:14.983000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:25:09.854000+00:00",
+      "durationSeconds": 66.351,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Gemini",
+      "title": "Google Gemini",
+      "url": "https://gemini.google.com/u/1/app?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid-media&utm_campaign=bkws&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhlFQrmYD6EZ9KddD-fZwt0g5&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSdechYJYXbnNzZKBa2r-QQTjg5K6StA3CCYvxwMA-Zje6pD2eNhN4MaAqDkEALw_wcB&pageId=none",
+      "timestamp": "2026-05-10T23:25:05.283000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "‎Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:25:01.088000+00:00",
+      "durationSeconds": 8.765,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Untitled - Google Chrome",
+      "timestamp": "2026-05-10T23:25:00.582000+00:00",
+      "durationSeconds": 0.505,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:24:55.884000+00:00",
+      "durationSeconds": 4.697,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "‎Google Gemini - Google Chrome",
+      "timestamp": "2026-05-10T23:24:55.289000+00:00",
+      "durationSeconds": 0.594,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "New Tab - Google Chrome",
+      "timestamp": "2026-05-10T23:24:36.911000+00:00",
+      "durationSeconds": 18.377,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:24:27.450000+00:00",
+      "durationSeconds": 37.832,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants - Google Chrome",
+      "timestamp": "2026-05-10T23:24:27.417000+00:00",
+      "durationSeconds": 9.493,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "copilot github new news - Google Search",
+      "title": "copilot github new news - Google Search",
+      "url": "https://www.google.com/search?q=copilot+github+new+news&sca_esv=af156264804c4707&biw=1897&bih=1182&sxsrf=ANbL-n53nXyRf1AV97sgwsVEx8mHJd98dg%3A1778455343401&ei=LxMBaqWcGL3bruEP-OWlqAE&ved=0ahUKEwjl7_e37q-UAxW9rSsGHfhyCRUQ4dUDCBM&uact=5&oq=copilot+github+new+news&gs_lp=Egxnd3Mtd2l6LXNlcnAiF2NvcGlsb3QgZ2l0aHViIG5ldyBuZXdzMgYQABgWGB4yCxAAGIAEGIoFGIYDMggQABiABBiiBDIIEAAYgAQYogQyCBAAGIAEGKIESLUnUM8GWIYmcAF4AZABAJgBhwGgAawKqgEEMTAuNbgBA8gBAPgBAZgCEKAChwvCAgoQABhHGNYEGLADwgIOEAAYgAQYigUYkQIYsQPCAgsQABiABBiKBRiRAsICChAAGIAEGBQYhwLCAgUQABiABMICCBAAGBYYHhgKwgIFEAAY7wXCAgUQIRigAcICBRAhGJ8FmAMAiAYBkAYIkgcEMTAuNqAHyk6yBwM5Lja4B4ILwgcEMi0xNsgHQIAIAQ&sclient=gws-wiz-serp",
+      "timestamp": "2026-05-10T23:24:05.282000+00:00",
+      "durationSeconds": 22.167,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:23:44.998000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "copilot github new news - Google Search",
+      "title": "copilot github new news - Google Search",
+      "url": "https://www.google.com/search?q=copilot+github+new+news&sca_esv=af156264804c4707&biw=1897&bih=1182&sxsrf=ANbL-n53nXyRf1AV97sgwsVEx8mHJd98dg%3A1778455343401&ei=LxMBaqWcGL3bruEP-OWlqAE&ved=0ahUKEwjl7_e37q-UAxW9rSsGHfhyCRUQ4dUDCBM&uact=5&oq=copilot+github+new+news&gs_lp=Egxnd3Mtd2l6LXNlcnAiF2NvcGlsb3QgZ2l0aHViIG5ldyBuZXdzMgYQABgWGB4yCxAAGIAEGIoFGIYDMggQABiABBiiBDIIEAAYgAQYogQyCBAAGIAEGKIESLUnUM8GWIYmcAF4AZABAJgBhwGgAawKqgEEMTAuNbgBA8gBAPgBAZgCEKAChwvCAgoQABhHGNYEGLADwgIOEAAYgAQYigUYkQIYsQPCAgsQABiABBiKBRiRAsICChAAGIAEGBQYhwLCAgUQABiABMICCBAAGBYYHhgKwgIFEAAY7wXCAgUQIRigAcICBRAhGJ8FmAMAiAYBkAYIkgcEMTAuNqAHyk6yBwM5Lja4B4ILwgcEMi0xNsgHQIAIAQ&sclient=gws-wiz-serp",
+      "timestamp": "2026-05-10T23:23:05.227000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "OpenAI news - Google Search",
+      "title": "OpenAI news - Google Search",
+      "url": "https://www.google.com/search?q=OpenAI+news&sca_esv=af156264804c4707&sxsrf=ANbL-n5zbQOyZqOD-BuOFHadeL97ydFQOQ%3A1778455127072&ei=VxIBapCYBPXtmLQPgIG26Q4&biw=2300&bih=1182&ved=0ahUKEwjQn-TQ7a-UAxX1NoYAHYCALe0Q4dUDCBM&uact=5&oq=OpenAI+news&gs_lp=Egxnd3Mtd2l6LXNlcnAiC09wZW5BSSBuZXdzMg4QABiABBiKBRiRAhixAzILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgUQABiABDILEAAYgAQYigUYkQIyBRAAGIAEMgsQABiABBiKBRiRAjIFEAAYgAQyBRAAGIAEMgUQABiABEiPJFDyDljtInADeAGQAQCYAZUBoAG1CKoBAzYuNbgBA8gBAPgBAZgCDqACjgnCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICChAjGIAEGIoFGCfCAhAQLhiABBiKBRhDGMcBGNEDwgIREC4YgAQYsQMYgwEYxwEY0QPCAg4QLhiABBixAxjHARjRA8ICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgQQIxgnwgITEC4YgAQYigUYQxixAxjHARjRA8ICChAAGIAEGIoFGEPCAg0QABiABBiKBRhDGLEDwgIiEC4YgAQYigUYQxixAxjHARjRAxiXBRjcBBjeBBjgBNgBAZgDAOIDBRIBMSBAiAYBkAYKugYGCAEQARgUkgcDOC42oAfCSbIHAzUuNrgH_QjCBwYwLjIuMTLIBz6ACAE&sclient=gws-wiz-serp",
+      "timestamp": "2026-05-10T23:23:05.226000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:22:44.928000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "copilot github new news - Google Search - You're sharing this tab with Gemini for the duration of this conversation - Google Chrome",
+      "timestamp": "2026-05-10T23:22:36.878000+00:00",
+      "durationSeconds": 110.538,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "copilot usage policy - Google Search - You're sharing this tab with Gemini for the duration of this conversation - Google Chrome",
+      "timestamp": "2026-05-10T23:22:29.851000+00:00",
+      "durationSeconds": 7.026,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "google.com/search?q=copilot+usage+policy&sca_esv=af156264804c4707&biw=1897&bih=1182&sxsrf=ANbL-n6Op7jXDtqUjPUPKZ4nH0S1awbs2w%3A1778455326927&ei=HhMBatmtOL_aruEPnbfcwQU&oq=cop+new+usage+policy&gs_lp=Egxnd3Mtd2l6LXNlcnAiFGNvcCBuZXcgdXNhZ2UgcG9saWN5KgIIADIIEAAYgAQYogQyCBAAGIAEGKIEMgUQABjvBTIIEAAYiQUYogQyBRAAGO8FSLcNUABY4wNwAHgBkAEAmAFioAGDAqoBATO4AQPIAQD4AQGYAgOgApcCwgIGEAAYBxgemAMAkgcDMi4xoAe-B7IHAzIuMbgHlwLCBwMyLTPIBw2ACAE&sclient=gws-wiz-serp - You're sharing this tab with Gemini for the duration of this conversation - Google Chrome",
+      "timestamp": "2026-05-10T23:22:23.544000+00:00",
+      "durationSeconds": 6.306,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Open AI new usage policy - Google Search - You're sharing this tab with Gemini for the duration of this conversation - Google Chrome",
+      "timestamp": "2026-05-10T23:22:07.065000+00:00",
+      "durationSeconds": 16.478,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "OpenAI news - Google Search",
+      "title": "OpenAI news - Google Search",
+      "url": "https://www.google.com/search?q=OpenAI+news&sca_esv=af156264804c4707&sxsrf=ANbL-n5zbQOyZqOD-BuOFHadeL97ydFQOQ%3A1778455127072&ei=VxIBapCYBPXtmLQPgIG26Q4&biw=2300&bih=1182&ved=0ahUKEwjQn-TQ7a-UAxX1NoYAHYCALe0Q4dUDCBM&uact=5&oq=OpenAI+news&gs_lp=Egxnd3Mtd2l6LXNlcnAiC09wZW5BSSBuZXdzMg4QABiABBiKBRiRAhixAzILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgUQABiABDILEAAYgAQYigUYkQIyBRAAGIAEMgsQABiABBiKBRiRAjIFEAAYgAQyBRAAGIAEMgUQABiABEiPJFDyDljtInADeAGQAQCYAZUBoAG1CKoBAzYuNbgBA8gBAPgBAZgCDqACjgnCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICChAjGIAEGIoFGCfCAhAQLhiABBiKBRhDGMcBGNEDwgIREC4YgAQYsQMYgwEYxwEY0QPCAg4QLhiABBixAxjHARjRA8ICCBAAGIAEGLEDwgILEAAYgAQYsQMYgwHCAgQQIxgnwgITEC4YgAQYigUYQxixAxjHARjRA8ICChAAGIAEGIoFGEPCAg0QABiABBiKBRhDGLEDwgIiEC4YgAQYigUYQxixAxjHARjRAxiXBRjcBBjeBBjgBNgBAZgDAOIDBRIBMSBAiAYBkAYKugYGCAEQARgUkgcDOC42oAfCSbIHAzUuNrgH_QjCBwYwLjIuMTLIBz6ACAE&sclient=gws-wiz-serp",
+      "timestamp": "2026-05-10T23:22:05.179000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune",
+      "url": "https://fortune.com/article/sam-altman-chatgpt-gen-z-millennials-life-advisor-operating-system/",
+      "timestamp": "2026-05-10T23:22:05.178000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "OpenAI news - Google Search - You're sharing this tab with Gemini for the duration of this conversation - Google Chrome",
+      "timestamp": "2026-05-10T23:21:32.468000+00:00",
+      "durationSeconds": 34.596,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune - Google Chrome",
+      "timestamp": "2026-05-10T23:21:20.387000+00:00",
+      "durationSeconds": 12.08,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "summariez - Google Chrome",
+      "timestamp": "2026-05-10T23:21:19.847000+00:00",
+      "durationSeconds": 0.539,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "AI Mode - Google Chrome",
+      "timestamp": "2026-05-10T23:21:18.721000+00:00",
+      "durationSeconds": 1.125,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:21:14.910000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune",
+      "url": "https://fortune.com/article/sam-altman-chatgpt-gen-z-millennials-life-advisor-operating-system/",
+      "timestamp": "2026-05-10T23:21:05.126000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "summariez",
+      "title": "summariez",
+      "url": "chrome://contextual-tasks/?q=summariez&sourceid=chrome&ie=UTF-8&udm=50&aep=48&cud=0&qsubts=1778455200782&source=chrome.crn.obic&cs=1&hl=en-US&biw=2300&bih=1182&mstk=AUtExfCQMjVgMEuJ9exGfh-W5lTreXdeyTYNCrLNLbhDf3OL8e8OUW3EIMADrOxgYB9c_-wSswA4-Xl_CAmfgrE5W9oUAcBnNxu0Bf2yuLiewzFKSZ2jl9_70aQDVhYT_GbBrgaZNreHSYGgwVOGLtIjdt8FP_NHAHtacYM&csuir=1&chrome_task_id=9f53c20e-2064-4891-a9f6-29906f16f095",
+      "timestamp": "2026-05-10T23:21:05.125000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:20:14.852000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune - Google Chrome",
+      "timestamp": "2026-05-10T23:20:05.412000+00:00",
+      "durationSeconds": 73.308,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "summariez",
+      "title": "summariez",
+      "url": "chrome://contextual-tasks/?q=summariez&sourceid=chrome&ie=UTF-8&udm=50&aep=48&cud=0&qsubts=1778455200782&source=chrome.crn.obic&cs=1&hl=en-US&biw=2300&bih=1182&mstk=AUtExfCQMjVgMEuJ9exGfh-W5lTreXdeyTYNCrLNLbhDf3OL8e8OUW3EIMADrOxgYB9c_-wSswA4-Xl_CAmfgrE5W9oUAcBnNxu0Bf2yuLiewzFKSZ2jl9_70aQDVhYT_GbBrgaZNreHSYGgwVOGLtIjdt8FP_NHAHtacYM&csuir=1&chrome_task_id=9f53c20e-2064-4891-a9f6-29906f16f095",
+      "timestamp": "2026-05-10T23:20:05.074000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "AI Mode - Google Chrome",
+      "timestamp": "2026-05-10T23:20:01.051000+00:00",
+      "durationSeconds": 4.36,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune - Google Chrome",
+      "timestamp": "2026-05-10T23:19:52.997000+00:00",
+      "durationSeconds": 8.053,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Google Chrome",
+      "timestamp": "2026-05-10T23:19:48.903000+00:00",
+      "durationSeconds": 4.093,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune - Google Chrome",
+      "timestamp": "2026-05-10T23:19:46.830000+00:00",
+      "durationSeconds": 2.072,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Google Chrome",
+      "timestamp": "2026-05-10T23:19:45.804000+00:00",
+      "durationSeconds": 1.025,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune - Google Chrome",
+      "timestamp": "2026-05-10T23:19:39.853000+00:00",
+      "durationSeconds": 5.95,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "fortune.com wants to: Show notifications",
+      "timestamp": "2026-05-10T23:19:32.081000+00:00",
+      "durationSeconds": 7.771,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune",
+      "url": "https://fortune.com/article/sam-altman-chatgpt-gen-z-millennials-life-advisor-operating-system/",
+      "timestamp": "2026-05-10T23:19:20.291000+00:00",
+      "durationSeconds": 44.782,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T23:19:20.290000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune - Google Chrome",
+      "timestamp": "2026-05-10T23:19:18.643000+00:00",
+      "durationSeconds": 13.437,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "OpenAI news - Google Search - Google Chrome",
+      "timestamp": "2026-05-10T23:19:15.435000+00:00",
+      "durationSeconds": 3.207,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "lastest news on AI - Google Search - Google Chrome",
+      "timestamp": "2026-05-10T23:18:47.197000+00:00",
+      "durationSeconds": 28.237,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:18:44.838000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "New Tab - Google Chrome",
+      "timestamp": "2026-05-10T23:18:42.744000+00:00",
+      "durationSeconds": 4.452,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T23:17:59.183000+00:00",
+      "durationSeconds": 21.062,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Rules | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T23:17:59.179000+00:00",
+      "durationSeconds": 43.564,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Team Jerry Document - Google Docs - Google Chrome",
+      "timestamp": "2026-05-10T23:17:57.353000+00:00",
+      "durationSeconds": 1.825,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "activitywatch-prompting.mdc — aw-prompting",
+      "timestamp": "2026-05-10T23:17:47.317000+00:00",
+      "durationSeconds": 10.035,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "title": "Team Jerry Document - Google Docs",
+      "url": "https://docs.google.com/document/d/1leHYY22cTldeK4cVNPRBSU9V9rzRB4MseApkSPspCxQ/edit?tab=t.eq53ddy6z43d#heading=h.hi140bsbilki",
+      "timestamp": "2026-05-10T23:17:46.421000+00:00",
+      "durationSeconds": 12.761,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Team Jerry Document - Google Docs - Google Chrome",
+      "timestamp": "2026-05-10T23:17:46.407000+00:00",
+      "durationSeconds": 0.909,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:17:44.782000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "mdc vs md - Google Search - Google Chrome",
+      "timestamp": "2026-05-10T23:17:36.686000+00:00",
+      "durationSeconds": 9.72,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "mdc - Google Search - Google Chrome",
+      "timestamp": "2026-05-10T23:17:31.592000+00:00",
+      "durationSeconds": 5.093,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "New Tab - Google Chrome",
+      "timestamp": "2026-05-10T23:17:29.729000+00:00",
+      "durationSeconds": 1.862,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Team Jerry Document - Google Docs - Google Chrome",
+      "timestamp": "2026-05-10T23:17:29.075000+00:00",
+      "durationSeconds": 0.653,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "title": "Team Jerry Document - Google Docs",
+      "url": "https://docs.google.com/document/d/1leHYY22cTldeK4cVNPRBSU9V9rzRB4MseApkSPspCxQ/edit?tab=t.eq53ddy6z43d#heading=h.hi140bsbilki",
+      "timestamp": "2026-05-10T23:16:20.168000+00:00",
+      "durationSeconds": 60.076,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:16:14.762000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "activitywatch-prompting.mdc — aw-prompting",
+      "timestamp": "2026-05-10T23:16:12.991000+00:00",
+      "durationSeconds": 76.083,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "title": "Team Jerry Document - Google Docs",
+      "url": "https://docs.google.com/document/d/1leHYY22cTldeK4cVNPRBSU9V9rzRB4MseApkSPspCxQ/edit?tab=t.eq53ddy6z43d#heading=h.hi140bsbilki",
+      "timestamp": "2026-05-10T23:15:20.112000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:15:14.706000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "title": "Team Jerry Document - Google Docs",
+      "url": "https://docs.google.com/document/d/1leHYY22cTldeK4cVNPRBSU9V9rzRB4MseApkSPspCxQ/edit?tab=t.eq53ddy6z43d#heading=h.hi140bsbilki",
+      "timestamp": "2026-05-10T23:14:20.059000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "AGENTS.md — aw-prompting",
+      "timestamp": "2026-05-10T23:14:05.256000+00:00",
+      "durationSeconds": 127.734,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "activity-analysis-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T23:13:54.397000+00:00",
+      "durationSeconds": 10.858,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "AGENTS.md — aw-prompting",
+      "timestamp": "2026-05-10T23:13:52.998000+00:00",
+      "durationSeconds": 1.398,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "VS Code Settings — aw-prompting",
+      "timestamp": "2026-05-10T23:13:52.299000+00:00",
+      "durationSeconds": 0.698,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "AGENTS.md — aw-prompting",
+      "timestamp": "2026-05-10T23:13:50.982000+00:00",
+      "durationSeconds": 1.316,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:13:44.704000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "title": "Team Jerry Document - Google Docs",
+      "url": "https://docs.google.com/document/d/1leHYY22cTldeK4cVNPRBSU9V9rzRB4MseApkSPspCxQ/edit?tab=t.eq53ddy6z43d#heading=h.hi140bsbilki",
+      "timestamp": "2026-05-10T23:13:20.002000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:12:44.652000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor Settings — aw-prompting",
+      "timestamp": "2026-05-10T23:12:40.795000+00:00",
+      "durationSeconds": 70.186,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "title": "Team Jerry Document - Google Docs",
+      "url": "https://docs.google.com/document/d/1leHYY22cTldeK4cVNPRBSU9V9rzRB4MseApkSPspCxQ/edit?tab=t.eq53ddy6z43d#heading=h.hi140bsbilki",
+      "timestamp": "2026-05-10T23:12:19.954000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "AGENTS.md — aw-prompting",
+      "timestamp": "2026-05-10T23:11:47.506000+00:00",
+      "durationSeconds": 53.288,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "title": "Team Jerry Document - Google Docs",
+      "url": "https://docs.google.com/document/d/1leHYY22cTldeK4cVNPRBSU9V9rzRB4MseApkSPspCxQ/edit?tab=t.codxbvdl8sid#heading=h.roaxwlr6lq40",
+      "timestamp": "2026-05-10T23:11:26.975000+00:00",
+      "durationSeconds": 52.978,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Team Jerry Document - Google Docs - Google Chrome",
+      "timestamp": "2026-05-10T23:11:26.967000+00:00",
+      "durationSeconds": 20.538,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants - Google Chrome",
+      "timestamp": "2026-05-10T23:11:24.469000+00:00",
+      "durationSeconds": 2.497,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:11:19.839000+00:00",
+      "durationSeconds": 7.135,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:11:14.653000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:10:19.786000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:10:14.585000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "AGENTS.md — aw-prompting",
+      "timestamp": "2026-05-10T23:09:33.568000+00:00",
+      "durationSeconds": 110.9,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:09:19.730000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:08:44.582000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:08:19.669000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:07:44.529000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T23:06:58.026000+00:00",
+      "durationSeconds": 155.541,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "README.md — aw-mcp",
+      "timestamp": "2026-05-10T23:06:55.918000+00:00",
+      "durationSeconds": 2.107,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor",
+      "timestamp": "2026-05-10T23:06:50.490000+00:00",
+      "durationSeconds": 5.427,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor",
+      "timestamp": "2026-05-10T23:06:50.490000+00:00",
+      "durationSeconds": 0,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:06:19.554000+00:00",
+      "durationSeconds": 60.06,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:06:14.505000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:05:19.497000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:05:14.448000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "README.md — aw-mcp",
+      "timestamp": "2026-05-10T23:04:43.590000+00:00",
+      "durationSeconds": 126.901,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "url": "https://github.com/SarkarShubhdeep/aw-mcp",
+      "timestamp": "2026-05-10T23:04:40.604000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T23:04:39.987000+00:00",
+      "durationSeconds": 0.616,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants - Google Chrome",
+      "timestamp": "2026-05-10T23:04:23.586000+00:00",
+      "durationSeconds": 20.003,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Untitled - Google Chrome",
+      "timestamp": "2026-05-10T23:04:22.532000+00:00",
+      "durationSeconds": 1.053,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T23:04:19.425000+00:00",
+      "durationSeconds": 20.561,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "MCP Inspector",
+      "title": "MCP Inspector",
+      "url": "http://localhost:6274/?MCP_PROXY_AUTH_TOKEN=dd1584f464f30281a457ebfc1b133a630001d851f01d1b2c475b2eac6361e8d1#tools",
+      "timestamp": "2026-05-10T23:04:19.424000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Rules | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T23:04:19.364000+00:00",
+      "durationSeconds": 3.167,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:03:44.444000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "MCP Inspector - Google Chrome",
+      "timestamp": "2026-05-10T23:03:39.259000+00:00",
+      "durationSeconds": 40.104,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "MCP Inspector",
+      "title": "MCP Inspector",
+      "url": "http://localhost:6274/?MCP_PROXY_AUTH_TOKEN=dd1584f464f30281a457ebfc1b133a630001d851f01d1b2c475b2eac6361e8d1#tools",
+      "timestamp": "2026-05-10T23:03:37.161000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:02:44.390000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "README.md — aw-mcp",
+      "timestamp": "2026-05-10T23:02:38.804000+00:00",
+      "durationSeconds": 60.454,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "GUIDE.md — aw-mcp",
+      "timestamp": "2026-05-10T23:02:27.057000+00:00",
+      "durationSeconds": 11.746,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "README.md — aw-mcp",
+      "timestamp": "2026-05-10T23:02:17.244000+00:00",
+      "durationSeconds": 9.812,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "MCP Inspector - Google Chrome",
+      "timestamp": "2026-05-10T23:02:02.207000+00:00",
+      "durationSeconds": 15.036,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "README.md — aw-mcp",
+      "timestamp": "2026-05-10T23:02:01.374000+00:00",
+      "durationSeconds": 0.832,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "MCP Inspector",
+      "title": "MCP Inspector",
+      "url": "http://localhost:6274/?MCP_PROXY_AUTH_TOKEN=dd1584f464f30281a457ebfc1b133a630001d851f01d1b2c475b2eac6361e8d1#tools",
+      "timestamp": "2026-05-10T23:01:37.036000+00:00",
+      "durationSeconds": 60.056,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T23:01:37.035000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:01:14.384000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "MCP Inspector - Google Chrome",
+      "timestamp": "2026-05-10T23:00:59.847000+00:00",
+      "durationSeconds": 61.526,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Untitled - Google Chrome",
+      "timestamp": "2026-05-10T23:00:58.339000+00:00",
+      "durationSeconds": 1.507,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T23:00:36.982000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "README.md — aw-mcp",
+      "timestamp": "2026-05-10T23:00:16.326000+00:00",
+      "durationSeconds": 42.012,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T23:00:14.330000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "aw-mcp",
+      "timestamp": "2026-05-10T22:59:55.537000+00:00",
+      "durationSeconds": 20.788,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T22:59:53.453000+00:00",
+      "durationSeconds": 2.083,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Finder",
+      "title": "aw-mcp",
+      "timestamp": "2026-05-10T22:59:50.505000+00:00",
+      "durationSeconds": 2.947,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Finder",
+      "title": "aw-mcp",
+      "timestamp": "2026-05-10T22:59:50.487000+00:00",
+      "durationSeconds": 0,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Finder",
+      "title": "aw-prompting ",
+      "timestamp": "2026-05-10T22:59:48.126000+00:00",
+      "durationSeconds": 2.378,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Finder",
+      "title": "aw-prompting ",
+      "timestamp": "2026-05-10T22:59:48.126000+00:00",
+      "durationSeconds": 0,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Finder",
+      "title": "aw-mcp",
+      "timestamp": "2026-05-10T22:59:43.597000+00:00",
+      "durationSeconds": 4.538,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Finder",
+      "title": "Finder",
+      "timestamp": "2026-05-10T22:59:43.003000+00:00",
+      "durationSeconds": 0.595,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:59:36.927000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:58:44.320000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Unknown",
+      "title": "",
+      "timestamp": "2026-05-10T22:58:39.158000+00:00",
+      "durationSeconds": 1626.823,
+      "watcher": "afk",
+      "bucketId": "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Unknown",
+      "title": "",
+      "timestamp": "2026-05-10T22:58:39.158000+00:00",
+      "durationSeconds": 16.621,
+      "watcher": "afk",
+      "bucketId": "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T22:58:36.964000+00:00",
+      "durationSeconds": 66.038,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:58:36.877000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "loginwindow",
+      "title": "Login",
+      "timestamp": "2026-05-10T22:58:29.824000+00:00",
+      "durationSeconds": 7.139,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "loginwindow",
+      "title": "Login",
+      "timestamp": "2026-05-10T22:58:29.824000+00:00",
+      "durationSeconds": 0,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:57:44.262000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:56:36.747000+00:00",
+      "durationSeconds": 60.059,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:56:14.243000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:55:36.691000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Unknown",
+      "title": "",
+      "timestamp": "2026-05-10T22:55:29.391000+00:00",
+      "durationSeconds": 189.767,
+      "watcher": "afk",
+      "bucketId": "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:55:14.192000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T22:54:49.847000+00:00",
+      "durationSeconds": 220.028,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor Agents",
+      "timestamp": "2026-05-10T22:54:39.847000+00:00",
+      "durationSeconds": 9.999,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T22:54:38.170000+00:00",
+      "durationSeconds": 1.676,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:54:36.640000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor Agents",
+      "timestamp": "2026-05-10T22:54:34.266000+00:00",
+      "durationSeconds": 3.903,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T22:54:28.234000+00:00",
+      "durationSeconds": 6.031,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor Agents",
+      "timestamp": "2026-05-10T22:54:25.514000+00:00",
+      "durationSeconds": 2.719,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T22:54:12.668000+00:00",
+      "durationSeconds": 12.845,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor Agents",
+      "timestamp": "2026-05-10T22:54:12.036000+00:00",
+      "durationSeconds": 0.631,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Notion",
+      "title": "Journal/Year Timeline",
+      "timestamp": "2026-05-10T22:54:11.112000+00:00",
+      "durationSeconds": 0.923,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor Agents",
+      "timestamp": "2026-05-10T22:54:07.003000+00:00",
+      "durationSeconds": 4.108,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "work-narrative-2026-04-14_to_04-28.md — aw-prompting",
+      "timestamp": "2026-05-10T22:54:03.391000+00:00",
+      "durationSeconds": 3.611,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor",
+      "timestamp": "2026-05-10T22:53:59.844000+00:00",
+      "durationSeconds": 3.546,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor ●",
+      "timestamp": "2026-05-10T22:53:58.302000+00:00",
+      "durationSeconds": 1.541,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor",
+      "timestamp": "2026-05-10T22:53:53.814000+00:00",
+      "durationSeconds": 4.493,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Cursor",
+      "title": "Cursor Agents",
+      "timestamp": "2026-05-10T22:53:51.143000+00:00",
+      "durationSeconds": 2.67,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:53:44.167000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Notion",
+      "title": "Journal/Year Timeline",
+      "timestamp": "2026-05-10T22:53:42.198000+00:00",
+      "durationSeconds": 8.944,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Rules | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:53:41.125000+00:00",
+      "durationSeconds": 1.072,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:53:36.464000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:52:44.112000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:51:36.335000+00:00",
+      "durationSeconds": 60.072,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:51:14.110000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:50:36.284000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:50:14.054000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:49:36.213000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:48:44.057000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Notion",
+      "title": "Journal/Year Timeline",
+      "timestamp": "2026-05-10T22:48:42.812000+00:00",
+      "durationSeconds": 298.312,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules#agentsmd",
+      "timestamp": "2026-05-10T22:48:36.169000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules",
+      "timestamp": "2026-05-10T22:48:36.168000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:47:44.001000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules",
+      "timestamp": "2026-05-10T22:47:36.117000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Rules | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:47:27.899000+00:00",
+      "durationSeconds": 74.912,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Quickstart | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:47:19.699000+00:00",
+      "durationSeconds": 8.199,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Setup | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:47:14.408000+00:00",
+      "durationSeconds": 5.29,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Plugins | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:46:56.772000+00:00",
+      "durationSeconds": 17.635,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Hooks | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:46:52.900000+00:00",
+      "durationSeconds": 3.871,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Subagents | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:46:48.947000+00:00",
+      "durationSeconds": 3.952,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Worktrees | Cursor Docs",
+      "title": "Worktrees | Cursor Docs",
+      "url": "https://cursor.com/docs/configuration/worktrees",
+      "timestamp": "2026-05-10T22:46:36.074000+00:00",
+      "durationSeconds": 60.043,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Model Context Protocol (MCP) | Cursor Docs",
+      "title": "Model Context Protocol (MCP) | Cursor Docs",
+      "url": "https://cursor.com/docs/mcp",
+      "timestamp": "2026-05-10T22:46:36.073000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Worktrees | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:46:19.138000+00:00",
+      "durationSeconds": 29.808,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:46:13.953000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Canvases | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:45:47.264000+00:00",
+      "durationSeconds": 31.873,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Browser | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:45:44.483000+00:00",
+      "durationSeconds": 2.78,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Model Context Protocol (MCP) | Cursor Docs",
+      "title": "Model Context Protocol (MCP) | Cursor Docs",
+      "url": "https://cursor.com/docs/mcp",
+      "timestamp": "2026-05-10T22:45:36.018000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "TimeHuddle — Team Time Tracking",
+      "title": "TimeHuddle — Team Time Tracking",
+      "url": "https://timehuddledev.os.mieweb.org/app/clock",
+      "timestamp": "2026-05-10T22:45:36.017000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Model Context Protocol (MCP) | Cursor Docs - Google Chrome",
+      "timestamp": "2026-05-10T22:45:17.261000+00:00",
+      "durationSeconds": 27.221,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Untitled - Google Chrome",
+      "timestamp": "2026-05-10T22:45:11.529000+00:00",
+      "durationSeconds": 5.731,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Cursor — Build Software with AI Agents - Google Chrome",
+      "timestamp": "2026-05-10T22:45:08.170000+00:00",
+      "durationSeconds": 3.358,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Cursor · Tab - Google Chrome",
+      "timestamp": "2026-05-10T22:45:06.727000+00:00",
+      "durationSeconds": 1.442,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Cursor — Build Software with AI Agents - Google Chrome",
+      "timestamp": "2026-05-10T22:45:04.371000+00:00",
+      "durationSeconds": 2.355,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "Cursor: The best way to code with AI - Google Chrome",
+      "timestamp": "2026-05-10T22:45:00.703000+00:00",
+      "durationSeconds": 3.667,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "cursor - Google Search - Google Chrome",
+      "timestamp": "2026-05-10T22:44:56.777000+00:00",
+      "durationSeconds": 3.925,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "New Tab - Google Chrome",
+      "timestamp": "2026-05-10T22:44:54.252000+00:00",
+      "durationSeconds": 2.524,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:44:43.947000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "TimeHuddle — Team Time Tracking",
+      "title": "TimeHuddle — Team Time Tracking",
+      "url": "https://timehuddledev.os.mieweb.org/app/clock",
+      "timestamp": "2026-05-10T22:44:41.926000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "TimeHuddle — Team Time Tracking - Google Chrome",
+      "timestamp": "2026-05-10T22:44:41.920000+00:00",
+      "durationSeconds": 12.331,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "TimeHarbor - Your Personal Time Tracking Assistant",
+      "title": "TimeHarbor - Your Personal Time Tracking Assistant",
+      "url": "https://timehuddle.os.mieweb.org/",
+      "timestamp": "2026-05-10T22:44:36.015000+00:00",
+      "durationSeconds": 5.91,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "TimeHuddle — Team Time Tracking",
+      "title": "TimeHuddle — Team Time Tracking",
+      "url": "https://timehuddledev.os.mieweb.org/app/messages",
+      "timestamp": "2026-05-10T22:44:36.014000+00:00",
+      "durationSeconds": 0.001,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "TimeHarbor - Your Personal Time Tracking Assistant - Google Chrome",
+      "timestamp": "2026-05-10T22:44:35.969000+00:00",
+      "durationSeconds": 5.95,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Mindmup",
+      "title": "Mindmup",
+      "url": "https://app.mindmup.com/map/?id=71faebd3-7e20-40ea-85fe-6fc188c06c38",
+      "timestamp": "2026-05-10T22:43:43.895000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "TimeHuddle — Team Time Tracking",
+      "title": "TimeHuddle — Team Time Tracking",
+      "url": "https://timehuddledev.os.mieweb.org/app/messages",
+      "timestamp": "2026-05-10T22:43:41.029000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "TimeHuddle — Team Time Tracking",
+      "title": "TimeHuddle — Team Time Tracking",
+      "url": "https://timehuddledev.os.mieweb.org/app/settings",
+      "timestamp": "2026-05-10T22:42:43.772000+00:00",
+      "durationSeconds": 57.256,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "TimeHuddle — Team Time Tracking - Google Chrome",
+      "timestamp": "2026-05-10T22:42:43.767000+00:00",
+      "durationSeconds": 112.201,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "TimeHarbor - Your Personal Time Tracking Assistant",
+      "title": "TimeHarbor - Your Personal Time Tracking Assistant",
+      "url": "https://timehuddle.os.mieweb.org/",
+      "timestamp": "2026-05-10T22:42:40.952000+00:00",
+      "durationSeconds": 2.819,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "ActivityWatch",
+      "title": "ActivityWatch",
+      "url": "http://localhost:5600/#/timeline",
+      "timestamp": "2026-05-10T22:42:40.951000+00:00",
+      "durationSeconds": 0,
+      "watcher": "web",
+      "bucketId": "aw-watcher-web-chrome_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "TimeHarbor - Your Personal Time Tracking Assistant - Google Chrome",
+      "timestamp": "2026-05-10T22:42:40.893000+00:00",
+      "durationSeconds": 2.873,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Unknown",
+      "title": "",
+      "timestamp": "2026-05-10T22:42:39.875000+00:00",
+      "durationSeconds": 769.515,
+      "watcher": "afk",
+      "bucketId": "aw-watcher-afk_Shubhdeeps-MacBook-Pro.local"
+    },
+    {
+      "app": "Google Chrome",
+      "title": "ActivityWatch - Google Chrome",
+      "timestamp": "2026-05-10T22:42:39.732000+00:00",
+      "durationSeconds": 1.16,
+      "watcher": "window",
+      "bucketId": "aw-watcher-window_Shubhdeeps-MacBook-Pro.local"
+    }
+  ],
+  "summary": [
+    {
+      "app": "Unknown",
+      "totalDurationSeconds": 3239.413
+    },
+    {
+      "app": "Google Chrome",
+      "totalDurationSeconds": 1431.543
+    },
+    {
+      "app": "Cursor",
+      "totalDurationSeconds": 1364.614
+    },
+    {
+      "app": "Notion",
+      "totalDurationSeconds": 308.17900000000003
+    },
+    {
+      "app": "Rules | Cursor Docs",
+      "totalDurationSeconds": 162.37400000000002
+    },
+    {
+      "app": "Ollama Context for ActivityWatch Data - Google Gemini",
+      "totalDurationSeconds": 150.905
+    },
+    {
+      "app": "Team Jerry Document - Google Docs",
+      "totalDurationSeconds": 125.816
+    },
+    {
+      "app": "SarkarShubhdeep/aw-mcp: MCP server for ActivityWatch - query activity data from AI assistants",
+      "totalDurationSeconds": 105.029
+    },
+    {
+      "app": "iTerm2",
+      "totalDurationSeconds": 75.487
+    },
+    {
+      "app": "MCP Inspector",
+      "totalDurationSeconds": 60.056
+    },
+    {
+      "app": "Worktrees | Cursor Docs",
+      "totalDurationSeconds": 60.043
+    },
+    {
+      "app": "TimeHuddle — Team Time Tracking",
+      "totalDurationSeconds": 57.257
+    },
+    {
+      "app": "Sam Altman: Gen Z uses ChatGPT as an 'operating system'—and won't make life decisions without it | Fortune",
+      "totalDurationSeconds": 44.782
+    },
+    {
+      "app": "copilot github new news - Google Search",
+      "totalDurationSeconds": 22.168000000000003
+    },
+    {
+      "app": "Ollama",
+      "totalDurationSeconds": 21.868000000000002
+    },
+    {
+      "app": "Finder",
+      "totalDurationSeconds": 18.947
+    },
+    {
+      "app": "loginwindow",
+      "totalDurationSeconds": 9.483
+    },
+    {
+      "app": "TimeHarbor - Your Personal Time Tracking Assistant",
+      "totalDurationSeconds": 8.729
+    },
+    {
+      "app": "Mindmup",
+      "totalDurationSeconds": 0.007
+    },
+    {
+      "app": "OpenAI news - Google Search",
+      "totalDurationSeconds": 0.001
+    },
+    {
+      "app": "Model Context Protocol (MCP) | Cursor Docs",
+      "totalDurationSeconds": 0.001
+    },
+    {
+      "app": "Google Gemini",
+      "totalDurationSeconds": 0
+    },
+    {
+      "app": "summariez",
+      "totalDurationSeconds": 0
+    },
+    {
+      "app": "ActivityWatch",
+      "totalDurationSeconds": 0
+    }
+  ],
+  "source": {
+    "app": "aw-gateway",
+    "host": "Shubhdeeps-MacBook-Pro.local"
+  },
+  "truncated": false
+}

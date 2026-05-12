@@ -1,0 +1,634 @@
+{
+  "start_utc": "2026-04-27T14:08:30.471774+00:00",
+  "end_utc": "2026-05-11T14:08:30.471774+00:00",
+  "matched_event_count": 600,
+  "total_seconds": 24925.803999999996,
+  "by_app": [
+    [
+      "Cursor",
+      21615.343999999994
+    ],
+    [
+      "Google Chrome",
+      2898.1889999999985
+    ],
+    [
+      "Arc",
+      181.373
+    ],
+    [
+      "iTerm2",
+      109.408
+    ],
+    [
+      "ChatGPT",
+      44.589
+    ],
+    [
+      "Finder",
+      43.217
+    ],
+    [
+      "ChatGPT Atlas",
+      33.684
+    ]
+  ],
+  "by_day": [
+    [
+      "2026-04-27",
+      5995.442999999999
+    ],
+    [
+      "2026-04-28",
+      10572.88600000001
+    ],
+    [
+      "2026-04-29",
+      1273.3559999999998
+    ],
+    [
+      "2026-04-30",
+      998.2969999999999
+    ],
+    [
+      "2026-05-06",
+      303.01800000000003
+    ],
+    [
+      "2026-05-07",
+      1083.63
+    ],
+    [
+      "2026-05-10",
+      4399.167999999997
+    ],
+    [
+      "2026-05-11",
+      300.006
+    ]
+  ],
+  "top_titles": [
+    [
+      "Cursor :: Cursor Agents",
+      2432.52
+    ],
+    [
+      "Cursor :: SnapshotView.jsx \u2014 TimeHuddlePlaceholder",
+      2212.6440000000007
+    ],
+    [
+      "Cursor :: requirements-for-ai-aw-reporting.md \u2014 aw-prompting",
+      2207.1229999999996
+    ],
+    [
+      "Cursor :: insights-v2-2026-04-14_to_04-28.md \u2014 aw-prompting",
+      1608.4009999999998
+    ],
+    [
+      "Cursor :: button.jsx \u2014 TimeHuddlePlaceholder",
+      1367.563
+    ],
+    [
+      "Cursor :: activitywatch_mcp_server_1b4b7dc6.plan.md \u2014 aw-gateway",
+      1320.008
+    ],
+    [
+      "Cursor :: activity-analysis-2026-04-14_to_04-28.md \u2014 aw-prompting",
+      1303.153
+    ],
+    [
+      "Cursor :: add_email_to_snapshot_list_d6d5232c.plan.md \u2014 TimeHuddlePlaceholder",
+      1111.007
+    ],
+    [
+      "Cursor :: insights-v3-2026-04-14_to_04-28.md \u2014 aw-prompting",
+      1026.561
+    ],
+    [
+      "Cursor :: 2026-05-10_1911-2011.md \u2014 aw-prompting",
+      984.1630000000001
+    ],
+    [
+      "Cursor :: activitywatch-prompting.mdc \u2014 aw-prompting",
+      906.1030000000001
+    ],
+    [
+      "Cursor :: prompts.md \u2014 aw-prompting",
+      820.374
+    ],
+    [
+      "Google Chrome :: ActivityWatch - Google Chrome",
+      736.4500000000003
+    ],
+    [
+      "Cursor :: .env.local \u2014 aw-gateway",
+      718.8700000000002
+    ],
+    [
+      "Cursor :: work-narrative-2026-04-14_to_04-28.md \u2014 aw-prompting",
+      651.716
+    ],
+    [
+      "Cursor :: gateway-panel.tsx \u2014 aw-gateway",
+      622.3900000000001
+    ],
+    [
+      "Google Chrome :: Ollama Context for ActivityWatch Data - Google Gemini - Google Chrome",
+      594.2290000000003
+    ],
+    [
+      "Google Chrome :: ActivityWatch integration \u00b7 Scrum Team Jerry - Google Chrome",
+      552.816
+    ],
+    [
+      "Cursor :: snapshot-14d-2026-04-28T17-03-59-182Z.json \u2014 aw-prompting",
+      544.114
+    ],
+    [
+      "Cursor :: AGENTS.md \u2014 aw-prompting",
+      300.544
+    ]
+  ],
+  "sample_events": [
+    {
+      "timestamp": "2026-04-27T16:57:28.985000+00:00",
+      "duration": 4.371,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T16:57:33.357000+00:00",
+      "duration": 1.678,
+      "app": "Cursor",
+      "title": "PreviewHomeScreen.tsx \u2014 TheList"
+    },
+    {
+      "timestamp": "2026-04-27T16:57:35.036000+00:00",
+      "duration": 1.756,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T16:57:36.793000+00:00",
+      "duration": 1.358,
+      "app": "Cursor",
+      "title": "Cursor Agents"
+    },
+    {
+      "timestamp": "2026-04-27T16:57:38.152000+00:00",
+      "duration": 15.333,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T16:57:59.443000+00:00",
+      "duration": 18.295,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T16:59:13.416000+00:00",
+      "duration": 17.479,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T16:59:32.414000+00:00",
+      "duration": 1.743,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T16:59:35.012000+00:00",
+      "duration": 18.899,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:00:33.800000+00:00",
+      "duration": 124.561,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:02:39.416000+00:00",
+      "duration": 6.511,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:02:45.928000+00:00",
+      "duration": 10.594,
+      "app": "Cursor",
+      "title": "Git Graph \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:02:56.523000+00:00",
+      "duration": 72.323,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:04:13.550000+00:00",
+      "duration": 2.418,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:04:37.703000+00:00",
+      "duration": 0.667,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:04:39.534000+00:00",
+      "duration": 6.954,
+      "app": "Cursor",
+      "title": "HomeView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:04:46.489000+00:00",
+      "duration": 6.609,
+      "app": "Cursor",
+      "title": "pushedSnapshotsMock.js \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:04:53.099000+00:00",
+      "duration": 3.655,
+      "app": "Cursor",
+      "title": "PushedSnapshotsSection.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:04:56.755000+00:00",
+      "duration": 64.056,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:06:02.375000+00:00",
+      "duration": 4.747,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:06:08.198000+00:00",
+      "duration": 11.086,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:06:20.200000+00:00",
+      "duration": 63.13,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:23:28.857000+00:00",
+      "duration": 35.228,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:24:04.086000+00:00",
+      "duration": 115.089,
+      "app": "Cursor",
+      "title": "PushedSnapshotsSection.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:26:04.457000+00:00",
+      "duration": 3.334,
+      "app": "Cursor",
+      "title": "PushedSnapshotsSection.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:26:10.297000+00:00",
+      "duration": 5.182,
+      "app": "Cursor",
+      "title": "PushedSnapshotsSection.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:26:15.480000+00:00",
+      "duration": 17.049,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:26:35.976000+00:00",
+      "duration": 14.974,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:26:51.891000+00:00",
+      "duration": 72.397,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:28:08.050000+00:00",
+      "duration": 12.203,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:28:23.497000+00:00",
+      "duration": 1.403,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:28:27.090000+00:00",
+      "duration": 11.797,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:28:40.250000+00:00",
+      "duration": 2.973,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:28:44.470000+00:00",
+      "duration": 14.356,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:28:59.758000+00:00",
+      "duration": 7.267,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:29:08.575000+00:00",
+      "duration": 7.182,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:29:18.650000+00:00",
+      "duration": 18.163,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:29:38.308000+00:00",
+      "duration": 6.681,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:29:59.595000+00:00",
+      "duration": 19.612,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:30:42.008000+00:00",
+      "duration": 3.638,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:30:46.990000+00:00",
+      "duration": 6.707,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:30:54.703000+00:00",
+      "duration": 4.847,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:31:01.739000+00:00",
+      "duration": 4.122,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:31:07.346000+00:00",
+      "duration": 15.179,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:31:23.645000+00:00",
+      "duration": 0.758,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:31:25.447000+00:00",
+      "duration": 3.485,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:31:30.868000+00:00",
+      "duration": 13.883,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:31:45.483000+00:00",
+      "duration": 0.716,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:31:50.584000+00:00",
+      "duration": 12.679,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:32:05.240000+00:00",
+      "duration": 7.615,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:32:19.940000+00:00",
+      "duration": 48.053,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:33:09.614000+00:00",
+      "duration": 5.911,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:33:16.724000+00:00",
+      "duration": 9.37,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:33:27.140000+00:00",
+      "duration": 4.296,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:33:34.196000+00:00",
+      "duration": 3.779,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:33:41.415000+00:00",
+      "duration": 6.299,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:33:50.088000+00:00",
+      "duration": 5.978,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:33:57.581000+00:00",
+      "duration": 4.047,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:34:04.297000+00:00",
+      "duration": 2.05,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:34:07.929000+00:00",
+      "duration": 1.443,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:34:21.070000+00:00",
+      "duration": 8.29,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:34:38.548000+00:00",
+      "duration": 6.522,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:34:47.391000+00:00",
+      "duration": 9.512,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:34:58.192000+00:00",
+      "duration": 6.738,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:35:06.530000+00:00",
+      "duration": 3.314,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:35:10.785000+00:00",
+      "duration": 11.202,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:35:23.260000+00:00",
+      "duration": 8.12,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:36:33.830000+00:00",
+      "duration": 154.762,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:39:09.759000+00:00",
+      "duration": 56.546,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:40:11.083000+00:00",
+      "duration": 2.515,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:40:14.627000+00:00",
+      "duration": 89.664,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:41:45.255000+00:00",
+      "duration": 411.133,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:48:37.883000+00:00",
+      "duration": 2.185,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:48:46.236000+00:00",
+      "duration": 59.669,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:50:09.961000+00:00",
+      "duration": 3.459,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:50:13.421000+00:00",
+      "duration": 6.704,
+      "app": "Cursor",
+      "title": ""
+    },
+    {
+      "timestamp": "2026-04-27T17:50:20.126000+00:00",
+      "duration": 3.349,
+      "app": "Cursor",
+      "title": "SnapshotView.jsx \u2014 TimeHuddlePlaceholder"
+    },
+    {
+      "timestamp": "2026-04-27T17:50:23.476000+00:00",
+      "duration": 1.588,
+      "app": "Cursor",
+      "title": "Cursor"
+    },
+    {
+      "timestamp": "2026-04-27T17:50:25.052000+00:00",
+      "duration": 6.956,
+      "app": "Cursor",
+      "title": "Cursor \u25cf"
+    },
+    {
+      "timestamp": "2026-04-27T17:50:32.009000+00:00",
+      "duration": 10.661,
+      "app": "Cursor",
+      "title": "Cursor"
+    }
+  ]
+}

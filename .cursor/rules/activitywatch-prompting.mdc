@@ -1,0 +1,30 @@
+---
+description: ActivityWatch snapshots, honest narratives, and saved markdown outputs
+alwaysApply: true
+---
+
+# ActivityWatch prompting workspace
+
+This repo holds **prompt templates**, **requirements for AI reporting**, **snapshot JSON**, **insights**, and **generated work narratives** derived from ActivityWatch data.
+
+## Ground truth
+
+- Use **`prompts.md`** as the canonical instructions when analyzing snapshots or writing narratives. Match structure (steps, honesty about gaps, signal extraction).
+- **`requirements-for-ai-aw-reporting.md`** describes limits of AW data and how to improve downstream narratives — cite its themes when explaining blind spots (commits, meetings, issues).
+- **Do not invent git history, PRs, or meeting content** that are not in the provided snapshot, JSON, or explicitly pasted logs.
+
+## Outputs
+
+- Work narratives should be **honest**: state uncertainty where window titles are ambiguous; call out idle gaps and weak signals.
+- Prefer **concrete references** to app names, window titles, date ranges, and durations from the data when making claims.
+- **Always write a markdown file** when you produce a work recap or answer questions like “what did I do in the last hour/day/week?” or any bounded time window. Put the full narrative in the file; the chat reply can be a short summary plus the path.
+- Save under **`generated work narratives/`**. Filename pattern: `YYYY-MM-DD_HHmm-HHmm.md` (local window start–end), e.g. `2026-05-10_2236-2336.md`. For multi-day ranges, use `work-narrative-YYYY-MM-DD_to_YYYY-MM-DD.md` to match existing files.
+- Use the latest **`snapshot-*.json`** in the repo root (or the snapshot the user attached) as the data source; if none exists, say so and do not invent a file.
+
+## Example — claiming shipped work
+
+```markdown
+❌ BAD: "You shipped the tray feature on Tuesday."
+
+✅ GOOD: "Cursor window titles on Apr 14–15 repeatedly referenced tray-related files; AW alone cannot confirm merge or release without git or CI data."
+```
