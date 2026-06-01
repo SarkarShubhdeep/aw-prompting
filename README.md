@@ -2,6 +2,21 @@
 
 **ActivityWatch → honest AI work narratives.** This repository holds prompt templates, reporting requirements, sample snapshot exports, layered insights, and generated markdown narratives derived from local ActivityWatch telemetry. The goal is not to auto-generate performance scores, but to support **defensible recaps** of where time and attention went—while being explicit about what the data cannot prove.
 
+## Main deliverable — perfect narrative checklist
+
+After many agent-assisted passes on snapshots, sample narratives, and [`requirements-for-ai-aw-reporting.md`](requirements-for-ai-aw-reporting.md), the consolidated outcome is:
+
+**→ [`docs/checklist-perfect-work-narrative.md`](docs/checklist-perfect-work-narrative.md)**
+
+Use this as the **primary runbook** when you want a narrative that goes beyond hours and timelines—one with shipping evidence, friction signals, honest gaps, and confidence levels. It bundles:
+
+- What to **collect** before running an agent (AW snapshot, git, meetings, issues/PRs, work log, watcher hygiene)
+- What to **feed** the agent in one request
+- **Analysis steps** aligned with [`prompts.md`](prompts.md)
+- **Output sections** and a **quality review** before you treat the narrative as done
+
+[`prompts.md`](prompts.md) and [`requirements-for-ai-aw-reporting.md`](requirements-for-ai-aw-reporting.md) remain the deep references; the checklist is the practical distillation of that work.
+
 ## Who this is for
 
 - **Individual contributors** who want structured retrospectives from their own AW exports.
@@ -14,6 +29,7 @@
 |------|--------|
 | [`prompts.md`](prompts.md) | Canonical **prompt templates** and analyst steps for snapshot JSON (full narrative, gap/friction focus, and related variants). |
 | [`requirements-for-ai-aw-reporting.md`](requirements-for-ai-aw-reporting.md) | **Limits of AW-only inference** and ranked **practices** (git, meetings, issues, PRs, logs, watchers) that improve downstream narratives. |
+| [`docs/checklist-perfect-work-narrative.md`](docs/checklist-perfect-work-narrative.md) | **Actionable checklist** for data prep, agent analysis steps, output sections, and quality review before/after generating a narrative. |
 | [`docs/research-findings-activitywatch-work-reporting.md`](docs/research-findings-activitywatch-work-reporting.md) | **Synthesized research findings**: how AW supports work reporting, structural gaps, and improvements—intended for readers new to the repo. |
 | [`snapshot-jsons/`](snapshot-jsons/) | Example **raw AW exports** for a bounded time range. |
 | Additional `snapshot-*.json` / `aw-live-*.json` at repo root | Other example exports used in recent analyses (see filenames for time hints). |
@@ -23,11 +39,11 @@
 
 ## Quick start
 
-1. **Export** an ActivityWatch snapshot for the window you care about (this repo’s prompts assume JSON with `range`, `events`, `summary`, and `eventCount` as described in [`prompts.md`](prompts.md)).
-2. Open the relevant block in [`prompts.md`](prompts.md) (for example **Prompt 1 — Full Work Narrative**).
-3. Paste the JSON where indicated and run the prompt in your LLM environment of choice.
-4. Read [`requirements-for-ai-aw-reporting.md`](requirements-for-ai-aw-reporting.md) alongside the model output to **calibrate claims** (what AW can vs cannot show).
-5. For the consolidated “so what” on work reporting and gaps, read [**Research findings**](docs/research-findings-activitywatch-work-reporting.md).
+1. Open **[`docs/checklist-perfect-work-narrative.md`](docs/checklist-perfect-work-narrative.md)** and tick off data prep for your window.
+2. **Export** an ActivityWatch snapshot (`range`, `events`, `summary`, `eventCount` — see [`prompts.md`](prompts.md)).
+3. Run **Prompt 1 — Full Work Narrative** from [`prompts.md`](prompts.md) with the snapshot and any git/meeting/log supplements the checklist calls for.
+4. Review the draft against **Part 5** of the checklist (honesty rules, “shipped” evidence, gaps).
+5. Optional depth: [`requirements-for-ai-aw-reporting.md`](requirements-for-ai-aw-reporting.md) · [**Research findings**](docs/research-findings-activitywatch-work-reporting.md).
 
 Upstream tool: [ActivityWatch](https://activitywatch.net/) (local, open-source time tracking). **Everything below assumes ActivityWatch is installed, running, and recording**—that is the base product that actually tracks work; companion tools only read or forward what ActivityWatch already stores.
 
@@ -59,6 +75,7 @@ Window titles and URLs can contain **customer names, internal codenames, file pa
 
 ## Further reading
 
+- **[Checklist for a near-perfect work narrative](docs/checklist-perfect-work-narrative.md)** *(start here)*
 - [**Research findings: ActivityWatch data for work reporting**](docs/research-findings-activitywatch-work-reporting.md)
 - [**Requirements for AI / AW reporting**](requirements-for-ai-aw-reporting.md)
 - [**Prompt templates**](prompts.md)
